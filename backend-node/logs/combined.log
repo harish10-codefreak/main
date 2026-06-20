@@ -1,0 +1,10 @@
+2026-04-14 18:29:48 [DEBUG] GET /api/auth
+2026-04-14 18:29:48 [DEBUG] GET /favicon.ico
+2026-04-14 18:30:57 [DEBUG] HEAD /api/docs
+2026-04-14 18:33:54 [DEBUG] GET /api/portfolio
+2026-04-14 18:34:03 [DEBUG] GET /api/portfolio
+2026-04-14 18:34:10 [DEBUG] GET /api/docs/
+2026-04-14 18:34:52 [DEBUG] POST /api/auth/register
+2026-04-14 18:34:52 [DEBUG] POST /api/auth/login
+2026-04-14 18:34:52 [DEBUG] POST /api/albums
+2026-04-14 18:34:52 [DEBUG] POST /api/albums/1/photos
